@@ -52,5 +52,7 @@
     zmiana w powitanie
   	
     Commit&Push
+
+10. Questions
   	
     Mamy konflikt
