@@ -5,7 +5,7 @@ def przywitaj(imie):
 
 def main():
     imiona = ["Ala", "Bartek"]
-    print("Something")
+    print("Something in main")
     for imie in imiona:
         print(przywitaj(imie))
 
